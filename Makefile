@@ -3,7 +3,7 @@ CXXFLAGS ?= -O3 -Wall -Wextra -std=c++17
 LDFLAGS ?=
 
 TARGET := sfxgen
-SRC := sfxgen.cpp
+SRC := sfxgen.cpp tone_plugin.cpp whitenoise_plugin.cpp campfire_plugin.cpp
 OBJ := $(SRC:.cpp=.o)
 
 .PHONY: all clean
